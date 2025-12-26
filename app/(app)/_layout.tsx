@@ -1,18 +1,19 @@
-import { Slot } from "expo-router";
-import { StyleSheet, Text, View } from "react-native";
+import { Stack } from "expo-router";
+import { StyleSheet, View } from "react-native";
 
 export default function RootLayout() {
   return (
     <View style={styles.container}>
-      <View style={styles.header}>
+      {/* <View style={styles.header}>
         <Text>Header</Text>
-      </View>
+      </View> */}
 
-      <Slot />
+      {/* <Slot /> */}
+      <Stack />
 
-      <View style={styles.footer}>
+      {/* <View style={styles.footer}>
         <Text>Footer</Text>
-      </View>
+      </View> */}
     </View>
   );
 }

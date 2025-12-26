@@ -15,7 +15,8 @@ export default function Home() {
       <Link href="/about">About</Link>
       <Link href="/profile">Profile</Link>
       <Link href="/products">Products</Link>
-      <Link href="/check-not-found">Check Not Found</Link>
+      <Link href="/(auth)/login">Login</Link>
+
     </View>
   );
 }
