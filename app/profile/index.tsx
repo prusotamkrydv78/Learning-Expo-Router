@@ -1,3 +1,4 @@
+import { Link } from 'expo-router'
 import React from 'react'
 import { StyleSheet, Text, View } from 'react-native'
 
@@ -5,6 +6,7 @@ export default function Profile() {
     return (
         <View style={styles.container}>
             <Text>Profile</Text>
+            <Link href='/profile/second'>Go to not found</Link>
         </View>
     )
 }
