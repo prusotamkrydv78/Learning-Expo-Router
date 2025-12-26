@@ -9,6 +9,10 @@ export default function ProductsList() {
             <Link href="/products/1">Product 1</Link>
             <Link href="/products/2">Product 2</Link>
             <Link href="/products/3">Product 3</Link>
+            <Link href="/products/best-sellers/playstation-5">PlayStation 5</Link>
+            <Link href="/products/deals/xbox-series-x">Xbox Series X</Link>
+            <Link href="/products/search/switch">Switch</Link>
+            <Link href="/products/second-details">Second Details</Link>
         </View>
     )
 }
